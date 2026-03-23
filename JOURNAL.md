@@ -15,3 +15,8 @@
 - **Changes Made**: Read requested instruction files; no code changes.
 - **Context and Reasons for Changes**: User explicitly asked to read both instruction files and confirm alignment.
 
+
+### **New Interaction**
+- **Hook Version**: 1.02
+- **Date**: 23-03-2026 11:44
+- **Prompt**: Could you explain to me how bubble sort works in theory using python terms?

@@ -5,3 +5,6 @@ Automatically captured prompt log. Entries are appended in chronological order (
 ### 23-03-2026 11:29
 - **Prompt**: read #file:copilot-instructions.md and #file:journal-logger.agent.md
 
+### 23-03-2026 11:44
+- **Prompt**: Could you explain to me how bubble sort works in theory using python terms?
+
